@@ -187,6 +187,22 @@
     .footer-bottom { max-width: 1160px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
     .footer-copyright { font-size: 0.68rem; color: rgba(255,255,255,0.28); }
 
+    /* NEUROAI COMMUNITY */
+    #community { background: var(--white); }
+    .x-group { margin-top: 3rem; }
+    .x-group-label { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-dk); margin-bottom: 0.5rem; }
+    .x-group-title { font-family: var(--serif); font-size: 1.5rem; font-weight: 300; color: var(--black); margin-bottom: 1.25rem; display: flex; align-items: baseline; gap: 0.6rem; }
+    .x-count { font-family: var(--sans); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; color: var(--ash); border: 1px solid var(--border); padding: 0.1rem 0.45rem; }
+    .x-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); border-top: 1px solid var(--border); border-left: 1px solid var(--border); }
+    .x-card { background: var(--white); padding: 1.1rem 1.2rem; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 0.2rem; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); transition: background 0.2s, box-shadow 0.2s; min-width: 0; }
+    .x-card:hover { background: var(--section-bg); box-shadow: inset 0 -2px 0 var(--gold); }
+    .x-handle { font-size: 0.86rem; font-weight: 600; color: var(--black); overflow-wrap: anywhere; }
+    .x-name { font-size: 0.72rem; color: var(--stone); }
+    .x-affil { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-dk); line-height: 1.5; }
+    .x-card-web .x-handle::after { content: ' \2197'; color: var(--gold-dk); }
+    @media (max-width: 600px) { .x-grid { grid-template-columns: 1fr 1fr; } .x-card { padding: 0.85rem 0.8rem; } .x-handle { font-size: 0.78rem; } .x-affil { font-size: 0.6rem; } }
+    .x-note { font-size: 0.72rem; color: var(--ash); margin-top: 2rem; line-height: 1.7; }
+
     /* RESPONSIVE */
     @media (max-width: 900px) {
       nav { padding: 0 1.5rem; }
@@ -231,6 +247,7 @@
     <li><a href="#speakers">Faculty</a></li>
     <li><a href="#venue">Venue</a></li>
     <li><a href="#participants">Participants</a></li>
+    <li><a href="#community">NeuroAI</a></li>
     <li><a href="#apply" class="nav-cta-link" onclick="openModal();return false;">Apply</a></li>
   </ul>
 </nav>
@@ -535,6 +552,87 @@
   </div>
 </section>
 
+<!-- NEUROAI COMMUNITY -->
+<div class="gold-rule" style="opacity:0.3;"></div>
+<section id="community">
+  <div class="section">
+    <p class="section-label">Stay Connected</p>
+    <h2 class="section-heading">The NeuroAI Community <em>on X</em></h2>
+    <p class="section-intro">Large-scale neurophysiology increasingly meets machine learning: brain foundation models, digital twins, and neural data at scale. Below is a curated list of researchers, startups, and institutes active in the NeuroAI space, a starting point for participants who want to follow the field beyond the workshop.</p>
+    <div class="x-group">
+      <p class="x-group-label">Primary Researchers</p>
+      <h3 class="x-group-title">Labs &amp; investigators <span class="x-count">29</span></h3>
+      <div class="x-grid">
+      <a class="x-card" href="https://x.com/AToliasLab" target="_blank" rel="noopener"><span class="x-handle">@AToliasLab</span><span class="x-name">Andreas Tolias&#x27;s lab</span><span class="x-affil">Stanford · Metamorphic · Enigma</span></a>
+      <a class="x-card" href="https://x.com/naturecomputes" target="_blank" rel="noopener"><span class="x-handle">@naturecomputes</span><span class="x-affil">Stanford · Metamorphic · Enigma</span></a>
+      <a class="x-card" href="https://x.com/SuryaGanguli" target="_blank" rel="noopener"><span class="x-handle">@SuryaGanguli</span><span class="x-name">Surya Ganguli</span><span class="x-affil">Stanford · Metamorphic · Enigma</span></a>
+      <a class="x-card" href="https://x.com/KonstantinWille" target="_blank" rel="noopener"><span class="x-handle">@KonstantinWille</span><span class="x-affil">Brain foundation models · Metamorphic</span></a>
+      <a class="x-card" href="https://x.com/shelling343" target="_blank" rel="noopener"><span class="x-handle">@shelling343</span><span class="x-affil">Metamorphic</span></a>
+      <a class="x-card" href="https://x.com/cogphilosopher" target="_blank" rel="noopener"><span class="x-handle">@cogphilosopher</span><span class="x-affil">Stanford · Enigma</span></a>
+      <a class="x-card" href="https://x.com/dyamins" target="_blank" rel="noopener"><span class="x-handle">@dyamins</span><span class="x-affil">Stanford · Stanford Digital Brain Project</span></a>
+      <a class="x-card" href="https://x.com/kfrankelab" target="_blank" rel="noopener"><span class="x-handle">@kfrankelab</span><span class="x-affil">Stanford Medicine</span></a>
+      <a class="x-card" href="https://x.com/doristsao" target="_blank" rel="noopener"><span class="x-handle">@doristsao</span><span class="x-affil">Astera</span></a>
+      <a class="x-card" href="https://x.com/dileeplearning" target="_blank" rel="noopener"><span class="x-handle">@dileeplearning</span><span class="x-affil">Astera</span></a>
+      <a class="x-card" href="https://x.com/phillip_isola" target="_blank" rel="noopener"><span class="x-handle">@phillip_isola</span><span class="x-affil">MIT</span></a>
+      <a class="x-card" href="https://x.com/TonyZador" target="_blank" rel="noopener"><span class="x-handle">@TonyZador</span><span class="x-affil">Cold Spring Harbor Laboratory</span></a>
+      <a class="x-card" href="https://x.com/tyrell_turing" target="_blank" rel="noopener"><span class="x-handle">@tyrell_turing</span><span class="x-affil">Mila · Google</span></a>
+      <a class="x-card" href="https://x.com/JeanRemiKing" target="_blank" rel="noopener"><span class="x-handle">@JeanRemiKing</span><span class="x-affil">Meta FAIR · Digital Brain Project</span></a>
+      <a class="x-card" href="https://x.com/KanakaRajanPhD" target="_blank" rel="noopener"><span class="x-handle">@KanakaRajanPhD</span><span class="x-affil">Harvard · Kempner Institute</span></a>
+      <a class="x-card" href="https://x.com/TrackingPlumes" target="_blank" rel="noopener"><span class="x-handle">@TrackingPlumes</span><span class="x-name">Alex Mathis</span><span class="x-affil">EPFL</span></a>
+      <a class="x-card" href="https://x.com/TimKietzmann" target="_blank" rel="noopener"><span class="x-handle">@TimKietzmann</span><span class="x-affil">Universität Osnabrück</span></a>
+      <a class="x-card" href="https://x.com/alxecker" target="_blank" rel="noopener"><span class="x-handle">@alxecker</span><span class="x-affil">Universität Göttingen · Metamorphic · Enigma</span></a>
+      <a class="x-card" href="https://x.com/ShahabBakht" target="_blank" rel="noopener"><span class="x-handle">@ShahabBakht</span><span class="x-affil">Université de Montréal</span></a>
+      <a class="x-card" href="https://x.com/g_lajoie_" target="_blank" rel="noopener"><span class="x-handle">@g_lajoie_</span><span class="x-affil">Université de Montréal · Mila</span></a>
+      <a class="x-card" href="https://x.com/evadyer" target="_blank" rel="noopener"><span class="x-handle">@evadyer</span><span class="x-affil">University of Pennsylvania</span></a>
+      <a class="x-card" href="https://x.com/chethan" target="_blank" rel="noopener"><span class="x-handle">@chethan</span><span class="x-affil">Emory · Georgia Tech</span></a>
+      <a class="x-card" href="https://x.com/aran_nayebi" target="_blank" rel="noopener"><span class="x-handle">@aran_nayebi</span><span class="x-affil">Carnegie Mellon</span></a>
+      <a class="x-card" href="https://x.com/ninamiolane" target="_blank" rel="noopener"><span class="x-handle">@ninamiolane</span><span class="x-affil">UC Santa Barbara</span></a>
+      <a class="x-card" href="https://x.com/bariskurtkaya" target="_blank" rel="noopener"><span class="x-handle">@bariskurtkaya</span><span class="x-affil">UC Santa Barbara</span></a>
+      <a class="x-card" href="https://x.com/EddieChangMD" target="_blank" rel="noopener"><span class="x-handle">@EddieChangMD</span><span class="x-affil">Kaon · UCSF</span></a>
+      <a class="x-card" href="https://x.com/martin_schrimpf" target="_blank" rel="noopener"><span class="x-handle">@martin_schrimpf</span><span class="x-affil">Read/Write Labs · EPFL</span></a>
+      <a class="x-card" href="https://x.com/fatihdin4en" target="_blank" rel="noopener"><span class="x-handle">@fatihdin4en</span><span class="x-affil">Goodfire</span></a>
+      <a class="x-card" href="https://x.com/mehdiazabou" target="_blank" rel="noopener"><span class="x-handle">@mehdiazabou</span><span class="x-affil">Constellation</span></a>
+      </div>
+    </div>
+    <div class="x-group">
+      <p class="x-group-label">Startups &amp; Investors</p>
+      <h3 class="x-group-title">Companies &amp; foundations <span class="x-count">15</span></h3>
+      <div class="x-grid">
+      <a class="x-card" href="https://x.com/metamorphiclabs" target="_blank" rel="noopener"><span class="x-handle">@metamorphiclabs</span><span class="x-affil">Metamorphic</span></a>
+      <a class="x-card" href="https://x.com/SumnerLN" target="_blank" rel="noopener"><span class="x-handle">@SumnerLN</span><span class="x-affil">Merge Labs</span></a>
+      <a class="x-card" href="https://x.com/AlexKsendzovsky" target="_blank" rel="noopener"><span class="x-handle">@AlexKsendzovsky</span><span class="x-affil">The Biological Computing Co.</span></a>
+      <a class="x-card" href="https://x.com/junaxup" target="_blank" rel="noopener"><span class="x-handle">@junaxup</span><span class="x-affil">E11 Bio</span></a>
+      <a class="x-card" href="https://x.com/netholabs" target="_blank" rel="noopener"><span class="x-handle">@netholabs</span><span class="x-affil">Netholabs</span></a>
+      <a class="x-card" href="https://x.com/calarsenc" target="_blank" rel="noopener"><span class="x-handle">@calarsenc</span><span class="x-affil">Netholabs</span></a>
+      <a class="x-card" href="https://x.com/CatalinMitelut" target="_blank" rel="noopener"><span class="x-handle">@CatalinMitelut</span><span class="x-affil">Netholabs</span></a>
+      <a class="x-card" href="https://x.com/rahulchhabra07" target="_blank" rel="noopener"><span class="x-handle">@rahulchhabra07</span><span class="x-affil">Sabi</span></a>
+      <a class="x-card" href="https://x.com/iScienceLuvr" target="_blank" rel="noopener"><span class="x-handle">@iScienceLuvr</span><span class="x-affil">Sophont</span></a>
+      <a class="x-card" href="https://x.com/patrickmineault" target="_blank" rel="noopener"><span class="x-handle">@patrickmineault</span><span class="x-affil">Amaranth Foundation</span></a>
+      <a class="x-card" href="https://x.com/jamesfickel" target="_blank" rel="noopener"><span class="x-handle">@jamesfickel</span><span class="x-affil">Amaranth Foundation</span></a>
+      <a class="x-card" href="https://x.com/SeanEscola" target="_blank" rel="noopener"><span class="x-handle">@SeanEscola</span><span class="x-affil"></span></a>
+      <a class="x-card" href="https://x.com/protocollabs" target="_blank" rel="noopener"><span class="x-handle">@protocollabs</span><span class="x-affil">Protocol Labs</span></a>
+      <a class="x-card" href="https://x.com/viemccoy" target="_blank" rel="noopener"><span class="x-handle">@viemccoy</span><span class="x-affil">CoEvolution</span></a>
+      <a class="x-card" href="https://x.com/satpugnet" target="_blank" rel="noopener"><span class="x-handle">@satpugnet</span><span class="x-affil">CoEvolution</span></a>
+      </div>
+    </div>
+    <div class="x-group">
+      <p class="x-group-label">Institutes &amp; Publications</p>
+      <h3 class="x-group-title">Institutes, journals &amp; projects <span class="x-count">7</span></h3>
+      <div class="x-grid">
+      <a class="x-card" href="https://x.com/AsteraInstitute" target="_blank" rel="noopener"><span class="x-handle">@AsteraInstitute</span><span class="x-affil">Astera Institute</span></a>
+      <a class="x-card" href="https://x.com/NeuroCellPress" target="_blank" rel="noopener"><span class="x-handle">@NeuroCellPress</span><span class="x-affil">Neuron · Cell Press</span></a>
+      <a class="x-card" href="https://x.com/_TheTransmitter" target="_blank" rel="noopener"><span class="x-handle">@_TheTransmitter</span><span class="x-affil">The Transmitter</span></a>
+      <a class="x-card" href="https://x.com/AllenInstitute" target="_blank" rel="noopener"><span class="x-handle">@AllenInstitute</span><span class="x-affil">Allen Institute</span></a>
+      <a class="x-card" href="https://x.com/KempnerInst" target="_blank" rel="noopener"><span class="x-handle">@KempnerInst</span><span class="x-affil">Kempner Institute, Harvard</span></a>
+      <a class="x-card x-card-web" href="https://arni-institute.org" target="_blank" rel="noopener"><span class="x-handle">arni-institute.org</span><span class="x-affil">ARNI — NSF AI Institute for Artificial and Natural Intelligence, Columbia</span></a>
+      <a class="x-card x-card-web" href="https://enigmaproject.com" target="_blank" rel="noopener"><span class="x-handle">enigmaproject.com</span><span class="x-affil">Enigma Project, Stanford</span></a>
+      </div>
+    </div>
+
+    <p class="x-note">Affiliations are as listed in the community-curated list and may change. Links open in a new tab.</p>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
@@ -552,6 +650,7 @@
         <li><a href="#speakers">Faculty</a></li>
         <li><a href="#venue">Venue</a></li>
         <li><a href="#apply">Apply</a></li>
+        <li><a href="#community">NeuroAI Community</a></li>
       </ul>
     </div>
     <div>
